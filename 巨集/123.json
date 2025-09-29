@@ -1,0 +1,242 @@
+[
+  {
+    "time": 0.023248910903930664,
+    "type": "move",
+    "x": 1559,
+    "y": 197
+  },
+  {
+    "time": 0.3352680206298828,
+    "type": "move",
+    "x": 1531,
+    "y": 221
+  },
+  {
+    "time": 1.8475728034973145,
+    "type": "click",
+    "x": 553,
+    "y": 1057,
+    "button": "Button.left",
+    "pressed": true
+  },
+  {
+    "time": 1.9433519840240479,
+    "type": "click",
+    "x": 553,
+    "y": 1057,
+    "button": "Button.left",
+    "pressed": false
+  },
+  {
+    "time": 1.95896315574646,
+    "type": "move",
+    "x": 552,
+    "y": 1057
+  },
+  
+  {
+    "time": 4.399291276931763,
+    "type": "move",
+    "x": 619,
+    "y": 499
+  },
+  {
+    "time": 4.551504850387573,
+    "type": "click",
+    "x": 619,
+    "y": 499,
+    "button": "Button.left",
+    "pressed": true
+  },
+  {
+    "time": 4.663346767425537,
+    "type": "click",
+    "x": 619,
+    "y": 499,
+    "button": "Button.left",
+    "pressed": false
+  },
+  
+ 
+
+  {
+    "time": 5.88673210144043,
+    "type": "move",
+    "x": 398,
+    "y": 335
+  },
+  {
+    "time": 5.998833179473877,
+    "type": "click",
+    "x": 398,
+    "y": 335,
+    "button": "Button.left",
+    "pressed": true
+  },
+  {
+    "time": 6.119235992431641,
+    "type": "click",
+    "x": 398,
+    "y": 335,
+    "button": "Button.left",
+    "pressed": false
+  },
+  {
+    "time": 6.159070014953613,
+    "type": "move",
+    "x": 398,
+    "y": 335
+  },
+  {
+    "time": 7.263141632080078,
+    "type": "key_press",
+    "key": "2"
+  },
+  {
+    "time": 7.567628860473633,
+    "type": "key_press",
+    "key": "0"
+  },
+  {
+    "time": 7.959611415863037,
+    "type": "key_press",
+    "key": "8"
+  },
+  {
+    "time": 8.199571132659912,
+    "type": "key_press",
+    "key": "7"
+  },
+  {
+    "time": 9.167157411575317,
+    "type": "move",
+    "x": 397,
+    "y": 335
+  },
+  {
+    "time": 9.463144540786743,
+    "type": "move",
+    "x": 386,
+    "y": 368
+  },
+  {
+    "time": 9.663057088851929,
+    "type": "click",
+    "x": 386,
+    "y": 368,
+    "button": "Button.left",
+    "pressed": true
+  },
+  {
+    "time": 9.767082929611206,
+    "type": "click",
+    "x": 386,
+    "y": 368,
+    "button": "Button.left",
+    "pressed": false
+  },
+  {
+    "time": 10.54349398612976,
+    "type": "key_press",
+    "key": "2"
+  },
+  {
+    "time": 10.951501369476318,
+    "type": "key_press",
+    "key": "r"
+  },
+  {
+    "time": 11.27148962020874,
+    "type": "key_press",
+    "key": "i"
+  },
+  {
+    "time": 11.831345319747925,
+    "type": "key_press",
+    "key": "x"
+  },
+  {
+    "time": 12.039239883422852,
+    "type": "key_press",
+    "key": "i"
+  },
+  {
+    "time": 12.279448986053467,
+    "type": "key_press",
+    "key": "u"
+  },
+  {
+    "time": 12.463447093963623,
+    "type": "key_press",
+    "key": "x"
+  },
+  {
+    "time": 12.702720165252686,
+    "type": "key_press",
+    "key": "u"
+  },
+  {
+    "time": 13.495015382766724,
+    "type": "move",
+    "x": 386,
+    "y": 368
+  },
+ 
+  {
+    "time": 14.166954278945923,
+    "type": "move",
+    "x": 331,
+    "y": 458
+  },
+  {
+    "time": 14.287170171737671,
+    "type": "click",
+    "x": 331,
+    "y": 458,
+    "button": "Button.left",
+    "pressed": true
+  },
+  {
+    "time": 14.38292121887207,
+    "type": "click",
+    "x": 331,
+    "y": 458,
+    "button": "Button.left",
+    "pressed": false
+  },
+  {
+    "time": 15.718555212020874,
+    "type": "move",
+    "x": 332,
+    "y": 458
+  },
+  
+  {
+    "time": 17.382907152175903,
+    "type": "move",
+    "x": 1529,
+    "y": 229
+  },
+  {
+    "time": 17.48683500289917,
+    "type": "click",
+    "x": 1529,
+    "y": 229,
+    "button": "Button.left",
+    "pressed": true
+  },
+  {
+    "time": 17.56671118736267,
+    "type": "move",
+    "x": 1529,
+    "y": 229
+  },
+  {
+    "time": 17.574549436569214,
+    "type": "click",
+    "x": 1529,
+    "y": 229,
+    "button": "Button.left",
+    "pressed": false
+  }
+]
